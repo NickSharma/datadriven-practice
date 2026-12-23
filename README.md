@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grand_lion_3253), committe
 |---|---|---|---|
 | [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-12-17 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-17 |
-| [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-12-17 |
+| [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-17 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-17 |
 
 <!-- datadriven:index:end -->
