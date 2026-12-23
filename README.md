@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grand_lion_3253), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-12-17 |
+| [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-17 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-17 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-17 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-17 |
